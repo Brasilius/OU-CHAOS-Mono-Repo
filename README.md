@@ -57,12 +57,15 @@ technology.
 
 ```
 OU-CHAOS-Mono-Repo/
-├── .github/
-├── assets/               # Branding, banners & animations
-├── apps/                 # Deployable applications        (coming soon)
-├── packages/             # Shared libraries               (coming soon)
-├── docs/                 # Project documentation          (coming soon)
-├── cad_sims/                  # Project CAD Models and Sims    (coming soon)
+├── aero-sim/                         # Aerodynamic simulations
+│   ├── auto-data-upload-aero-sim/    # Rust tool for ingesting & uploading sim data
+│   └── *.ork                         # OpenRocket design files
+├── assets/                           # Branding, banners & animations
+├── CAD/                              # SolidWorks models (Git LFS)
+│   └── RA.V1/                        # RA V1 parts & assembly
+├── docs/                             # Design spreadsheets (requirements, motor selection)
+├── reports/                          # Formal reports (PDR)
+├── .gitattributes                    # Git LFS tracking rules
 └── README.md
 ```
 
