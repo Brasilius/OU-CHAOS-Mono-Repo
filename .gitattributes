@@ -36,3 +36,7 @@
 # Zip archives
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.ZIP filter=lfs diff=lfs merge=lfs -text
+
+# OpenRocket design files
+*.ork filter=lfs diff=lfs merge=lfs -text
+*.ORK filter=lfs diff=lfs merge=lfs -text
