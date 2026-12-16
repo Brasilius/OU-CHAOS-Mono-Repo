@@ -73,9 +73,16 @@ OU-CHAOS-Mono-Repo/
 <!-- Add real setup instructions as the toolchain lands. -->
 
 ```bash
+# Install Git LFS once per machine (required for SolidWorks & .zip files)
+# https://git-lfs.com
+git lfs install
+
 # Clone the monorepo
 git clone https://github.com/Brasilius/OU-CHAOS-Mono-Repo.git
 cd OU-CHAOS-Mono-Repo
+
+# If you cloned before installing Git LFS, fetch LFS-tracked files:
+git lfs pull
 ```
 
 ## 🗺 Roadmap

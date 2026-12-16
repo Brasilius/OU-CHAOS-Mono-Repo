@@ -1,0 +1,38 @@
+# Git LFS tracking rules
+# Ensure Git LFS is installed (`git lfs install`) before committing matching files.
+
+# SolidWorks core CAD files (Parts, Assemblies, Drawings)
+*.sldprt filter=lfs diff=lfs merge=lfs -text
+*.SLDPRT filter=lfs diff=lfs merge=lfs -text
+*.sldasm filter=lfs diff=lfs merge=lfs -text
+*.SLDASM filter=lfs diff=lfs merge=lfs -text
+*.slddrw filter=lfs diff=lfs merge=lfs -text
+*.SLDDRW filter=lfs diff=lfs merge=lfs -text
+
+# SolidWorks templates, library features, blocks, and sheet formats
+*.sldblk filter=lfs diff=lfs merge=lfs -text
+*.SLDBLK filter=lfs diff=lfs merge=lfs -text
+*.slddrt filter=lfs diff=lfs merge=lfs -text
+*.SLDDRT filter=lfs diff=lfs merge=lfs -text
+*.sldlfp filter=lfs diff=lfs merge=lfs -text
+*.SLDLFP filter=lfs diff=lfs merge=lfs -text
+*.sldftp filter=lfs diff=lfs merge=lfs -text
+*.SLDFTP filter=lfs diff=lfs merge=lfs -text
+*.prtdot filter=lfs diff=lfs merge=lfs -text
+*.PRTDOT filter=lfs diff=lfs merge=lfs -text
+*.asmdot filter=lfs diff=lfs merge=lfs -text
+*.ASMDOT filter=lfs diff=lfs merge=lfs -text
+*.drwdot filter=lfs diff=lfs merge=lfs -text
+*.DRWDOT filter=lfs diff=lfs merge=lfs -text
+
+# SolidWorks eDrawings
+*.eprt filter=lfs diff=lfs merge=lfs -text
+*.EPRT filter=lfs diff=lfs merge=lfs -text
+*.easm filter=lfs diff=lfs merge=lfs -text
+*.EASM filter=lfs diff=lfs merge=lfs -text
+*.edrw filter=lfs diff=lfs merge=lfs -text
+*.EDRW filter=lfs diff=lfs merge=lfs -text
+
+# Zip archives
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.ZIP filter=lfs diff=lfs merge=lfs -text
