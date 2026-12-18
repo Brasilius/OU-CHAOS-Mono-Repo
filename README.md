@@ -76,7 +76,7 @@ OU-CHAOS-Mono-Repo/
 <!-- Add real setup instructions as the toolchain lands. -->
 
 ```bash
-# Install Git LFS once per machine (required for SolidWorks & .zip files)
+# Install Git LFS once per machine (required for SolidWorks & .zip files & .ork)
 # https://git-lfs.com
 git lfs install
 
